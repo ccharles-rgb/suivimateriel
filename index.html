@@ -12,16 +12,16 @@
         <p class="eyebrow">Interface terrain</p>
         <h1>Suivi mat&eacute;riel chantier</h1>
         <p class="intro">
-          Acc&egrave;s rapide aux actions de sortie, retour, SAV et consultation Notion.
+          Acc&egrave;s rapide aux formulaires terrain et aux bases Notion.
         </p>
       </header>
 
       <section class="actions" aria-label="Actions principales">
-        <button class="action-button primary" type="button" data-action="search">
+        <button class="action-button primary" type="button" data-link="materiel">
           <span class="button-icon" aria-hidden="true">?</span>
           <span>
             <strong>Rechercher mat&eacute;riel</strong>
-            <small>Filtrer la liste de test</small>
+            <small>Ouvrir la recherche dans Notion</small>
           </span>
         </button>
 
@@ -66,43 +66,6 @@
         </button>
       </section>
 
-      <section class="search-panel" id="searchPanel" hidden>
-        <div class="section-heading">
-          <h2>Recherche mat&eacute;riel</h2>
-          <button class="ghost-button" type="button" id="closeSearch">Fermer</button>
-        </div>
-        <label class="search-label" for="searchInput">Nom du mat&eacute;riel</label>
-        <input id="searchInput" type="search" placeholder="Ex. visseuse, laser..." autocomplete="off">
-        <ul class="equipment-list" id="equipmentList"></ul>
-      </section>
-
-      <section class="info-panel">
-        <h2>Mode test</h2>
-        <p>
-          Cette page est une interface de d&eacute;monstration. Les vraies donn&eacute;es de
-          mat&eacute;riel, de mouvements et de SAV seront g&eacute;r&eacute;es dans Notion.
-        </p>
-      </section>
-
-      <section class="movements">
-        <div class="section-heading">
-          <h2>Derniers mouvements</h2>
-        </div>
-        <ul class="movement-list">
-          <li>
-            <strong>Visseuse Hilti</strong>
-            <span>Sortie vers chantier A - 08:15</span>
-          </li>
-          <li>
-            <strong>Laser rotatif</strong>
-            <span>Retour d&eacute;p&ocirc;t - Hier</span>
-          </li>
-          <li>
-            <strong>Perforateur SDS</strong>
-            <span>SAV signal&eacute; - 28/06</span>
-          </li>
-        </ul>
-      </section>
     </main>
 
     <script src="script.js"></script>
