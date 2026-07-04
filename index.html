@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Suivi mat&eacute;riel chantier</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Interface terrain</p>
+        <h1>Suivi mat&eacute;riel chantier</h1>
+        <p class="intro">
+          Acc&egrave;s rapide aux actions de sortie, retour, SAV et consultation Notion.
+        </p>
+      </header>
+
+      <section class="actions" aria-label="Actions principales">
+        <button class="action-button primary" type="button" data-action="search">
+          <span class="button-icon" aria-hidden="true">?</span>
+          <span>
+            <strong>Rechercher mat&eacute;riel</strong>
+            <small>Filtrer la liste de test</small>
+          </span>
+        </button>
+
+        <button class="action-button" type="button" data-link="sortie">
+          <span class="button-icon" aria-hidden="true">&gt;</span>
+          <span>
+            <strong>Sortie mat&eacute;riel</strong>
+            <small>D&eacute;clarer une prise chantier</small>
+          </span>
+        </button>
+
+        <button class="action-button" type="button" data-link="retour">
+          <span class="button-icon" aria-hidden="true">&lt;</span>
+          <span>
+            <strong>Retour mat&eacute;riel</strong>
+            <small>D&eacute;clarer un retour d&eacute;p&ocirc;t</small>
+          </span>
+        </button>
+
+        <button class="action-button warning" type="button" data-link="probleme">
+          <span class="button-icon" aria-hidden="true">!</span>
+          <span>
+            <strong>Signaler probl&egrave;me</strong>
+            <small>SAV, casse ou mat&eacute;riel manquant</small>
+          </span>
+        </button>
+
+        <button class="action-button dark" type="button" data-link="materiel">
+          <span class="button-icon" aria-hidden="true">[]</span>
+          <span>
+            <strong>Base Notion mat&eacute;riel</strong>
+            <small>Ouvrir l&rsquo;inventaire complet</small>
+          </span>
+        </button>
+
+        <button class="action-button dark" type="button" data-link="mouvements">
+          <span class="button-icon" aria-hidden="true">=</span>
+          <span>
+            <strong>Base Notion mouvements</strong>
+            <small>Consulter l&rsquo;historique</small>
+          </span>
+        </button>
+      </section>
+
+      <section class="search-panel" id="searchPanel" hidden>
+        <div class="section-heading">
+          <h2>Recherche mat&eacute;riel</h2>
+          <button class="ghost-button" type="button" id="closeSearch">Fermer</button>
+        </div>
+        <label class="search-label" for="searchInput">Nom du mat&eacute;riel</label>
+        <input id="searchInput" type="search" placeholder="Ex. visseuse, laser..." autocomplete="off">
+        <ul class="equipment-list" id="equipmentList"></ul>
+      </section>
+
+      <section class="info-panel">
+        <h2>Mode test</h2>
+        <p>
+          Cette page est une interface de d&eacute;monstration. Les vraies donn&eacute;es de
+          mat&eacute;riel, de mouvements et de SAV seront g&eacute;r&eacute;es dans Notion.
+        </p>
+      </section>
+
+      <section class="movements">
+        <div class="section-heading">
+          <h2>Derniers mouvements</h2>
+        </div>
+        <ul class="movement-list">
+          <li>
+            <strong>Visseuse Hilti</strong>
+            <span>Sortie vers chantier A - 08:15</span>
+          </li>
+          <li>
+            <strong>Laser rotatif</strong>
+            <span>Retour d&eacute;p&ocirc;t - Hier</span>
+          </li>
+          <li>
+            <strong>Perforateur SDS</strong>
+            <span>SAV signal&eacute; - 28/06</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
